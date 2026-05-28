@@ -5,9 +5,9 @@ from pathlib import Path
 from typing import Dict
 
 # ==================== RUTAS ====================
-BASE_DIR = Path(r"F:\adres_bot_proyecto")
-ARCHIVO_ENTRADA = BASE_DIR / "ejemplo_entrada.csv"
-ARCHIVO_SALIDA = BASE_DIR / "resultados_consulta.csv"
+BASE_DIR = Path(r"F:\adres_bot_proyecto")# Cambia esta ruta a la ubicación de tu proyecto
+ARCHIVO_ENTRADA = BASE_DIR / "../Docs/ejemplo_entrada.csv"
+ARCHIVO_SALIDA = BASE_DIR / "../Docs/resultados_consulta.csv"
 LOG_DIR = BASE_DIR / "logs"
 
 # Crear directorios si no existen
