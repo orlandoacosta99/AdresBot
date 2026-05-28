@@ -1,0 +1,16 @@
+# Dependencias del Bot ADRES
+# Versión 2.0
+
+# Selenium - Automatización web
+selenium>=4.15.0
+
+# WebDriver Manager - Gestión automática de ChromeDriver
+webdriver-manager>=4.0.0
+
+# Utilidades de Python (incluidas en la librería estándar, no requieren instalación)
+# - csv
+# - pathlib
+# - typing
+# - datetime
+# - logging
+# - time
